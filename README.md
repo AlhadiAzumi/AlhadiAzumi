@@ -192,7 +192,7 @@ flowchart TD
 
 <img align="right" src="./assets/workbench-scene.svg" width="174" alt="Animated workstation with a coding monitor, coffee, and a plant" />
 
-- **Building:** [Sakunode](https://sakunode.web.id) — automating personal finance tracking via WhatsApp Cloud API webhooks.
+- **Building:** [Sakunode](https://sakunode.web.id) — automating personal finance tracking via WhatsApp (Cloud API) webhooks.
 - **Learning:** Computer Vision, AI Agents, and Human-Centered AI through Pijak 2027.
 - **Exploring:** Blue-team cybersecurity fundamentals and scalable backend architecture.
 
